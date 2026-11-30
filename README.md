@@ -1,5 +1,7 @@
 # Trading Lab — 量化与价格行为本地学习工作台（AI 开发任务书模板）
 
+**中文** | [English](./README.en.md)
+
 > 一份专为 **AI 编程助手（Codex / Claude Code / Antigravity / Cursor）** 设计的完整工程任务书：直接把仓库内的 `CODEX_TASK.md` 交给 AI，即可在本地一键构建并部署一套**零行情费用、不绑死模型与品种、防未来函数、开箱即用**的量化与主观日内交易学习系统。
 
 ---
