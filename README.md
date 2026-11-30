@@ -33,7 +33,7 @@
 
 ### 1. 克隆本仓库
 ```bash
-git clone https://github.com/<your-username>/trading-lab-spec.git
+git clone https://github.com/Linertia/trading-lab-spec.git
 cd trading-lab-spec
 ```
 
