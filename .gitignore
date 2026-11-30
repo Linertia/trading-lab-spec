@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.local
+*.pem
+*.key
+
+# Local Data, Market Cache & User DB
+data/market/
+data/user/
+data/exports/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.parquet
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.pid
